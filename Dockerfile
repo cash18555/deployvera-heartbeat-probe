@@ -1,7 +1,6 @@
 FROM python:3.12-slim
 WORKDIR /app
 ENV PYTHONUNBUFFERED=1
-COPY heartbeat.py /app/heartbeat.py
-RUN mkdir -p /app/data
+COPY market_probe.py /app/market_probe.py
 EXPOSE 8080
-CMD ["python3", "/app/heartbeat.py"]
+CMD ["python3","/app/market_probe.py"]
